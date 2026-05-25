@@ -1,0 +1,7 @@
+node_modules
+.next
+.medusa
+npm-debug.log*
+.env*
+.git
+README.md

@@ -1,0 +1,4 @@
+[{"name":"hot-reloader","duration":48,"timestamp":15295496668,"id":3,"tags":{"version":"15.5.18"},"startTime":1779716477003,"traceId":"a20079dd30ec1810"},{"name":"compile-path","duration":104334,"timestamp":15295684568,"id":4,"tags":{"trigger":"middleware"},"startTime":1779716477191,"traceId":"a20079dd30ec1810"}]
+[{"name":"next-dev","duration":620177530,"timestamp":15294015164,"id":1,"tags":{},"startTime":1779716475521,"traceId":"a20079dd30ec1810"}]
+[{"name":"hot-reloader","duration":51,"timestamp":18947751050,"id":3,"tags":{"version":"15.5.18"},"startTime":1779720129284,"traceId":"fe4c864a46b77a19"},{"name":"compile-path","duration":124398,"timestamp":18948071177,"id":4,"tags":{"trigger":"middleware"},"startTime":1779720129604,"traceId":"fe4c864a46b77a19"}]
+[{"name":"next-dev","duration":123788470,"timestamp":18947166716,"id":1,"tags":{},"startTime":1779720128699,"traceId":"fe4c864a46b77a19"}]
